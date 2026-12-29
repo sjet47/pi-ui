@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true
+  },
+  "include": [
+    "extensions/pi-footer",
+    "extensions/pi-mr",
+    "extensions/pi-execution-time",
+    "extensions/pi-compact-calls",
+    "extensions/pi-inline-skill",
+    "extensions/pi-wordle",
+    "extensions/pi-recap/src"
+  ]
+}
